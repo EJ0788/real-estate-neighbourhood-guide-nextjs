@@ -82,9 +82,9 @@ export default function RelocationPage() {
               </thead>
               <tbody>
                 {[
-                  { type: 'Detached Home', van: '$1,784,700', sq: '$1,614,600', save: '~10%' },
-                  { type: 'Townhouse', van: '$1,016,700', sq: '$1,010,200', save: '~1%' },
-                  { type: 'Condo / Apartment', van: '$682,500', sq: '$593,600', save: '~13%' },
+                  { type: 'Detached Home', van: '$1,775,200', sq: '$1,681,800', save: '~5%' },
+                  { type: 'Townhouse', van: '$1,006,500', sq: '$968,600', save: '~4%' },
+                  { type: 'Condo / Apartment', van: '$673,400', sq: '$599,600', save: '~11%' },
                 ].map((row, i) => (
                   <tr key={row.type} className={i % 2 === 0 ? 'bg-white' : 'bg-cream'}>
                     <td className="px-5 py-4 font-medium text-forest">{row.type}</td>
